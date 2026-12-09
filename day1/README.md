@@ -1,4 +1,5 @@
 try below terraform cmd for professional practice.
+
 // for azurerm provider plugins upgrade.
 1. terraform init -upgrade       
 
