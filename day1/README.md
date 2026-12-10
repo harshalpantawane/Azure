@@ -10,3 +10,13 @@ try below terraform cmd for professional practice.
 // used saved plan, not generate apply time.
 
 3. terraform apply main.tfplan
+
+// main.tfplan file store in binary format and want to read run following cmd.
+
+// in human-readable format
+
+terraform show main.tfplan
+
+// If you want JSON format
+
+terraform show -json main.tfplan
