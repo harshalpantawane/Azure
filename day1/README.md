@@ -13,10 +13,10 @@ try below terraform cmd for professional practice.
 
 // main.tfplan file store in binary format and want to read run following cmd.
 
-in human-readable format
+// in human-readable format
 
 terraform show main.tfplan
 
-If you want JSON format
+// If you want JSON format
 
 terraform show -json main.tfplan
